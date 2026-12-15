@@ -18,6 +18,7 @@ dodge user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, ven
 erhai user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
 everpal user yes [boot.img]
 fairlady user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
+fog user yes [boot.img]
 gemstone userdebug yes [boot.img, dtbo.img, vendor_boot.img]
 giulia user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
 giuliac user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
