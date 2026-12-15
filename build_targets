@@ -51,3 +51,4 @@ volkswagen user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img
 waffle user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
 xigua user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
 xueying user yes [boot.img, dtbo.img, init_boot.img, recovery.img, vbmeta.img, vendor_boot.img]
+flame user yes [boot.img, dtbo.img, recovery.img, vendor_boot.img]
